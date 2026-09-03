@@ -1,0 +1,30 @@
+Rota:
+    É o caminho que define qual função será executada
+    quando o servidor receber uma requisição.
+		
+
+Parâmentro de rota:
+	É uma variável que é definida na rota para capturar 
+	os valores da URL para identificar alguma coisa específica. 
+
+Parâmentro de consulta:
+	É um par de chave e valor que é usado depois do ponto de interrogação
+    para filtrar ou definir como os dados serão retornados.
+
+Métodos HTTP:
+    GET: É um método usado para pegar, obter ou buscar dados do servidor.
+    POST: É um método usado para enviar dados para o servidor para criar
+    ou adicionar alguma coisa.
+
+Postman: É uma ferramenta de desenvolvimento usada para testar apis estão
+enviando requisição para o servidor. Com o postamn, é possível realizar
+requisições sem o front-end.
+
+Optional chaining: (?.) é uma forma de acessar algo sem dar erro caso não exista.
+
+Corpo da requisição: São os dados que é enviado para o servidor.
+
+Middleware: É uma forma de interceptar a requisição antes dela chegar na rota.
+    Exemplo: app.use(express.json()) é usado para interceptar a requisição quando 
+    o corpo da requisição for json, aí ao interceptar, ele transforma em objeto 
+    e coloca dentro de req.body.
